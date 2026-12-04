@@ -1,9 +1,9 @@
 <div align="center">
 
-# مِدَاد
+# Midad
 ### Midad Code
 
-*Midad (مِدَاد) is Arabic for "ink" — the medium of every idea worth writing down. Ours happens to be code.*
+*Midad is Arabic for "ink" — the medium of every idea worth writing down. Ours happens to be code.*
 
 </div>
 
